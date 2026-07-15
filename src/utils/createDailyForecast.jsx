@@ -21,7 +21,7 @@ function createDailyForecast(forecastList = []) {
 
   return Object.values(groupedDays)
     // Omite el día actual y toma los próximos cinco
-    .slice(1, 6)
+    .slice(0, 6)
     .map((dayForecasts) => {
       // Selecciona el pronóstico de las 12:00 o el primero disponible
       const mainForecast =

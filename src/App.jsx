@@ -49,7 +49,7 @@ function App() {
     // Evita buscar con el input vacío
     if (!cleanCity) {
       setSearchError(
-        "Escribe el nombre de una ciudad",
+        "Enter a city name",
       );
       return;
     }
@@ -57,7 +57,7 @@ function App() {
     // Evita buscar antes de que cities.json termine de cargar
     if (!citiesData) {
       setSearchError(
-        "Las ciudades todavía están cargando",
+        "The city list is still loading",
       );
       return;
     }
@@ -70,7 +70,7 @@ function App() {
 
     // Se ejecuta cuando la ciudad no existe
     if (!cityFound) {
-      setSearchError("No se encontró la ciudad");
+      setSearchError("City not found");
       setSelectedCity(null);
       setCurrentUrl("");
       setForecastUrl("");
@@ -122,7 +122,7 @@ function App() {
       dailyForecast={dailyForecast}
       loading={loading}
       error={error}
-      handleInputChange={handleInputChange}
+      handleInputChange={handleInputChange} 
       handleSubmit={handleSubmit}
     />
   );

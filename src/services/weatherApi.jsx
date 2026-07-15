@@ -18,7 +18,7 @@ function createWeatherUrls(city, apiKey) {
     lon: String(city.lon),
     appid: apiKey,
     units: "metric",
-    lang: "es",
+    lang: "en",
   });
 
   return {

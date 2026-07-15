@@ -15,14 +15,14 @@ function WeatherHighlights({ currentWeather }) {
   return (
     <section className="mt-10">
       <h2 className="mb-5 text-2xl font-bold">
-        Datos destacados de hoy
+        Today&apos;s Highlights
       </h2>
 
       <div className="grid gap-5 md:grid-cols-2">
         {/* Viento */}
         <article className="bg-[#1e213a] p-7 text-center">
           <p className="text-gray-300">
-            Velocidad del viento
+            Wind Speed
           </p>
 
           <p className="mt-5 text-5xl font-bold">
@@ -34,7 +34,7 @@ function WeatherHighlights({ currentWeather }) {
           </p>
 
           <p className="mt-5 text-gray-400">
-            Dirección:{" "}
+            Direction:{" "}
             {currentWeather.wind?.deg ?? 0}°
           </p>
         </article>
@@ -42,7 +42,7 @@ function WeatherHighlights({ currentWeather }) {
         {/* Humedad */}
         <article className="bg-[#1e213a] p-7 text-center">
           <p className="text-gray-300">
-            Humedad
+            Humidity
           </p>
 
           <p className="mt-5 text-5xl font-bold">
@@ -74,7 +74,7 @@ function WeatherHighlights({ currentWeather }) {
         {/* Visibilidad */}
         <article className="bg-[#1e213a] p-7 text-center">
           <p className="text-gray-300">
-            Visibilidad
+            Visibility
           </p>
 
           <p className="mt-5 text-5xl font-bold">
@@ -89,7 +89,7 @@ function WeatherHighlights({ currentWeather }) {
         {/* Presión */}
         <article className="bg-[#1e213a] p-7 text-center">
           <p className="text-gray-300">
-            Presión atmosférica
+            Air Pressure
           </p>
 
           <p className="mt-5 text-5xl font-bold">

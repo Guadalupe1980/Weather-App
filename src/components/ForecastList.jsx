@@ -4,7 +4,7 @@ function ForecastList({ dailyForecast = [] }) {
   const formatForecastDate = (date) => {
     return new Date(
       `${date}T00:00:00`,
-    ).toLocaleDateString("es-MX", {
+    ).toLocaleDateString("en-US", {
       weekday: "short",
       day: "numeric",
       month: "short",
@@ -19,11 +19,11 @@ function ForecastList({ dailyForecast = [] }) {
     <section>
 
       {dailyForecast.length > 0 ? (
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-5">
+        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-5 p-10">
           {dailyForecast.map((day) => (
             <article
               key={day.id}
-              className="bg-[#1e213a] p-4 text-center shadow-md transition hover:-translate-y-1"
+              className="bg-[#1e213a] p-3 text-center shadow-md transition hover:-translate-y-1"
             >
               <h3 className="capitalize">
                 {formatForecastDate(day.date)}
@@ -34,11 +34,6 @@ function ForecastList({ dailyForecast = [] }) {
                 alt={day.description}
                 className="mx-auto my-3 h-20 w-20 object-contain"
               />
-
-              <p className="mb-3 text-sm capitalize text-gray-300">
-                {day.description}
-              </p>
-
               <div className="flex justify-center gap-4">
                 <span className="font-semibold">
                   {day.max} °C
